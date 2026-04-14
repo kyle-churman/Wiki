@@ -1,0 +1,22 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    edit page
+{% endblock %}
+
+{% block body %}
+<h1>Edit an Existing Page</h1>
+<form method="POST">
+    <div class="form-group">
+        <label for="title">Page Title</label>
+        <input type="text" name="title" class="form-control" id="title" value="{{ title }}" readonly>
+    </div>
+
+    <div class="form-group">
+        <label for="content">Page Content</label>
+        <textarea name="content" class="form-control" id="content" required>{{ content }}</textarea>
+    </div>
+    {% csrf_token %}
+    <input id="edit" type="submit" value="Save">
+</form>
+{% endblock %}
