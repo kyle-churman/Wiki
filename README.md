@@ -28,7 +28,8 @@ A Wikipedia-like online encyclopedia.
 
 
 
-# Wiki Encyclopedia Requirements
+# Wiki Encyclopedia CS50W Requirements
+- https://cs50.harvard.edu/web/projects/1/wiki/
 
 ## Entry Page
 - Visiting `/wiki/TITLE`, where `TITLE` is the title of an encyclopedia entry, should render a page that displays the contents of that encyclopedia entry.
